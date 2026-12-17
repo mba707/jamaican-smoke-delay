@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+analysis/*/
+!analysis/scripts/
+*.vst3
+*.wav
+builds/
+
+# Local measurements and development-only comparisons
+analysis/
+docs/reference-behavior.md
+compare_smoke.py
+compare_wear.py
+test_tone.py
+test_push.py
+*.mp3
+*.pdb
+*.dll
+*.zip
